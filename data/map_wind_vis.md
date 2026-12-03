@@ -50,4 +50,6 @@ Wind Vector Map Alps
 
 ### Available upon Request
 
+## Contact
 
+To request access, contact MetGIS at **office@metgis.com**.
