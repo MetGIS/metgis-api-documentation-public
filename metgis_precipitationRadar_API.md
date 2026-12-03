@@ -82,4 +82,4 @@ Example response (shortened):
 
 ## Contact
 
-To request access, contact MetGIS at *office@metgis.com**.
+To request access, contact MetGIS at **office@metgis.com**.
