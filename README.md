@@ -39,3 +39,7 @@ Easy access to all official weather warnings for Europe. See the [documentation]
 ## MetGIS Shading API
 
 Worldwide Terrain Shadows. Calculated minute by minute based on terrain and the sun’s position. See the [documentation](metgis_shading_API_reference.md). 
+
+## MetGIS WindAPI
+
+Wind data in vectorised format for visualisation purposes [documentation](data/map_wind_vis.md)
